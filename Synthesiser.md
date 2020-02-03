@@ -16,4 +16,4 @@ A [Synthesiser](Synthesiser) allows the player to craft a variety of blocks and 
 A Synthesiser adds custom recipes, and supports multi-crafting and item NBT - unlike Minecraft's recipe system which does not.
 
 ## Issues
-- [Open issues relating to 'Synthesiser'](https://gitlab.com/origami-games/launch/issues?scope=all&utf8=✓&state=opened&search=Synthesiser)
+- [Open issues relating to 'Synthesiser'](https://github.com/origami-games/launch/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Synthesiser)

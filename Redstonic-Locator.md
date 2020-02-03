@@ -17,4 +17,4 @@ The [Redstonic Locator](Redstonic Locator) can be used to locate Redstone Ore bl
 | [Synthesiser](Synthesiser) | Redstonic Locator, Iron Block, Piston, Crafting Table |
 
 ## Issues
-- [Open issues relating to 'Redstonic Locator'](https://gitlab.com/origami-games/launch/issues?scope=all&utf8=✓&state=opened&search=Redstonic+Locator)
+- [Open issues relating to 'Redstonic Locator'](https://github.com/origami-games/launch/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+Redstonic+Locator)
