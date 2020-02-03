@@ -1,4 +1,4 @@
-<img src="https://github.com/origami-games/launch/tree/master/Launch%20(Resources)/assets/origami-games/textures/launch/item/redstonic_locator.png" align="right"/>
+<img src="https://github.com/origami-games/launch/tree/master/Launch%20(Resources)/assets/origami-games/textures/launch/item/redstonic_locator.png?raw=true" align="right"/>
 
 The [Redstonic Locator](Redstonic Locator) can be used to locate Redstone Ore blocks in a 5x5x5 cube, with the player as the centre, below Y=16
 
