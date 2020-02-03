@@ -8,7 +8,7 @@ The [Redstonic Locator](Redstonic Locator) can be used to locate Redstone Ore bl
 ### Drop Crafting
 | Name | Ingredients |
 | --- | --- |
-| [Redstonic Locator](Redstonic Locator) | Nether Quartz, Glass, Green Concrete, Redstone |
+| [Redstonic Locator](Redstonic-Locator) | Nether Quartz, Glass, Green Concrete, Redstone |
 
 ## Usage
 ### Drop Crafting
